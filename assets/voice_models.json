@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "sample_rate": 16000,
+  "models": [
+    {
+      "name": "Silero VAD",
+      "revision": "v6.2.3",
+      "path": "models/silero-vad/silero_vad.onnx",
+      "bytes": 2327524,
+      "sha256": "1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3",
+      "url": "https://raw.githubusercontent.com/snakers4/silero-vad/v6.2.3/src/silero_vad/data/silero_vad.onnx",
+      "github_blob": "https://api.github.com/repos/snakers4/silero-vad/git/blobs/80c5592ef1f4c9ede3e357bbd02eb863358a6a9d",
+      "license": "MIT"
+    },
+    {
+      "name": "Smart Turn v3.2 CPU",
+      "revision": "f766f81d3cfdf7737ac64aad813d91bbfd56bf93",
+      "path": "models/smart-turn/smart-turn-v3.2-cpu.onnx",
+      "bytes": 8679182,
+      "sha256": "2bb026316b14a660486a75b1733cd3fbab8c2fd0314dc9af7be49f8cca967e4f",
+      "url": "https://huggingface.co/pipecat-ai/smart-turn-v3/resolve/f766f81d3cfdf7737ac64aad813d91bbfd56bf93/smart-turn-v3.2-cpu.onnx",
+      "wheel_member": "pipecat/audio/turn/smart_turn/data/smart-turn-v3.2-cpu.onnx",
+      "license": "BSD-2-Clause"
+    }
+  ],
+  "wheel_fallback": {
+    "package": "pipecat-ai",
+    "version": "1.12.0",
+    "sha256": "4cd3dc071b7b64da7ac700a26a224b773ae6ef8d6694a4566332d2e5e39ed6d9",
+    "urls": [
+      "https://files.pythonhosted.org/packages/10/fe/566fd73f43e66ce48b9a7e5dfa9cf79c713184978681708ac5c109c233ee/pipecat_ai-1.12.0-py3-none-any.whl",
+      "https://pypi.tuna.tsinghua.edu.cn/packages/10/fe/566fd73f43e66ce48b9a7e5dfa9cf79c713184978681708ac5c109c233ee/pipecat_ai-1.12.0-py3-none-any.whl"
+    ]
+  }
+}
