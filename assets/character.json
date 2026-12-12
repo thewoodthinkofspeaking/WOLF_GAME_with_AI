@@ -1,0 +1,16 @@
+{
+  "name": "鲸鱼娘 · 大肥鱼",
+  "description": "参考社区Q版大肥鱼设定的AI衍生状态图，非官方",
+  "source": "https://treapgogo.github.io/deepseek-whale-girl/",
+  "states": {
+    "idle": "states/idle.png",
+    "listening": "states/listening.png",
+    "thinking": "states/thinking.png",
+    "speaking": "states/speaking.png",
+    "happy": "states/happy.png",
+    "sad": "states/sad.png",
+    "surprised": "states/listening.png"
+  },
+  "animation": {"style": "breathing_float", "interval_ms": 50, "amplitude_px": 3},
+  "notes": "当前6张静态状态PNG＋代码轻微浮动，非Live2D/逐帧口型；surprised复用listening，可另加图修改映射。"
+}
