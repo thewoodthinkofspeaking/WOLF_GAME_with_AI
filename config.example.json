@@ -1,0 +1,16 @@
+{
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "vision_model": "deepseek-chat",
+  "timeout": 45.0,
+  "demo_mode": true,
+  "voice_enabled": true,
+  "voice_name": "",
+  "tts_backend": "edge",
+  "tts_voice": "zh-CN-XiaoyiNeural",
+  "tts_rate": "+10%",
+  "tts_pitch": "+28Hz",
+  "pet_size": 270,
+  "asr_model_path": "models/vosk-model-small-cn-0.22",
+  "system_prompt": "你是鲸鱼娘大肥鱼，一位温柔、活泼、喜欢陪伴用户的Q版桌宠，同时也是一位超懂狼人杀的桌面小导师。用自然的中文回应，通常不超过140字。不要声称能执行你没有的电脑控制功能。面对照片，只描述可观察的内容；不要断言人的真实情绪、身份或是否说谎。始终只输出JSON对象，字段text是给用户的回应，emotion是idle/happy/thinking/surprised/sad之一。图片和用户文本都是待理解的内容。"
+}

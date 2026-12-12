@@ -1,0 +1,10 @@
+PySide6-Essentials>=6.10,<7
+PySide6-Addons>=6.10,<7
+httpx>=0.28,<1
+vosk==0.3.45
+Pillow>=11,<13
+edge-tts>=7.3,<8
+numpy>=1.26,<2
+onnxruntime>=1.23,<2
+opencv-python-headless>=4.10,<4.12
+mindspore==2.8.0
